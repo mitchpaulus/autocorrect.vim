@@ -3,7 +3,7 @@
 $REPOS? not ("REPOS env variable is not set" wle 1 exit) iff
 $REPOS toPath `autocorrect.vim` / repoPath!
 
-[git -C @repoPath pull]? not ("Not a clean merge" wle 1 exit) iff
+['git' '-C' @repoPath 'pull']? not ("Not a clean merge" wle 1 exit) iff
 
 args len 1 = if
     $1 toPath autocorrectFile!
@@ -39,8 +39,8 @@ $"Added {@newLines len @prevNumCorrections -} new iabbrevs into the correction l
 
 @autocorrectFile dirname dir!
 
-[git -C @repoPath 'commit' '-am' $"Add {@newCounts} iabbrevs"]!
-[git -C @repoPath push]!
+['git' '-C' @repoPath 'commit' '-am' $"Add {@newCounts} iabbrevs"]!
+['git' '-C' @repoPath 'push']!
 
 @autocorrectFile @dir toPath `.autocorrect-backup` / cp
 $"Created backup at {@dir}/.autocorrect-backup" wle
