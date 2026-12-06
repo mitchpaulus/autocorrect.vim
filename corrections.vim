@@ -2148,6 +2148,7 @@ ia crusing cruising
 ia crtuches crutches
 ia Crystallation Crystallization
 ia cucib cubic
+ia culrs curls
 ia curent current
 ia curerent current
 ia currrent current
@@ -4346,6 +4347,7 @@ ia identiifed identified
 ia identifer identifier
 ia identiifer identifier
 ia indentifier identifier
+ia indentifer identifier
 ia identifieres identifiers
 ia identiifers identifiers
 ia indentifiers identifiers
@@ -7861,6 +7863,7 @@ ia Semseter Semester
 ia semicolin semicolon
 ia smeinar seminar
 ia sned send
+ia sneders senders
 ia sendign sending
 ia seniro senior
 ia snese sense
