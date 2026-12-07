@@ -1066,6 +1066,7 @@ ia calcualted calculated
 ia calcuated calculated
 ia caluclated calculated
 ia claculated calculated
+ia caclulated calculated
 ia Calculationg Calculating
 ia calcualteing calculating
 ia calcualting calculating
@@ -1590,6 +1591,7 @@ ia compnay company
 ia ocmpany company
 ia comparny company
 ia Comapny Company
+ia comnpany company
 ia Comare Compare
 ia comapre compare
 ia comapred compared
@@ -5523,6 +5525,7 @@ ia Missign Missing
 ia missign missing
 ia missinng missing
 ia msising missing
+ia missnig missing
 ia mispelled misspelled
 ia Misktake Mistake
 ia msitakes mistakes
@@ -5716,6 +5719,7 @@ ia necesdarily necessarily
 ia necessrialy necessarily
 ia necessarilyu necessarily
 ia neeccessary necessary
+ia neccessity necessity
 ia NEed Need
 ia NEedc Need
 ia ened need
@@ -8234,6 +8238,7 @@ ia spacding spacing
 ia spcaign spacing
 ia sapcing spacing
 ia SPAGETTI SPAGHETTI
+ia spatail spatial
 ia speark speak
 ia SPeaker Speaker
 ia Sepcial Special
@@ -8542,6 +8547,7 @@ ia superviosr supervisor
 ia superivisory supervisory
 ia superviosry supervisory
 ia supervisoray supervisory
+ia supervisotry supervisory
 ia supplemaentary supplementary
 ia esupplied supplied
 ia Suuply Supply
@@ -9375,6 +9381,7 @@ ia tyuipcally typically
 ia tyupically typically
 ia TYpically Typically
 ia Typiclaly Typically
+ia Typeically Typically
 ia ubiqutous ubiquitous
 ia Ubutntu Ubuntu
 ia Ubutnu Ubuntu
