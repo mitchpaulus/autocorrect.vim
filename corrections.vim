@@ -201,6 +201,7 @@ ia Adminsitrative Administrative
 ia Adminsitrator Administrator
 ia administratior administrator
 ia adminstator administrator
+ia Adminsitrators Administrators
 ia adopeted adopted
 ia Adrain Adrian
 ia Advnaced Advanced
@@ -414,6 +415,7 @@ ia nand and
 ia tand and
 ia Andoever Andover
 ia Andorid Android
+ia Androied Android
 ia ancedote anecdote
 ia anemomenter anemometer
 ia Angleles Angeles
@@ -492,6 +494,7 @@ ia appiclations applications
 ia applciaitons applications
 ia applicaitons applications
 ia aplications applications
+ia appplications applications
 ia appleid applied
 ia apploied applied
 ia appllies applies
@@ -499,6 +502,7 @@ ia paplies applies
 ia Appyly Apply
 ia applky apply
 ia paply apply
+ia APply Apply
 ia appoinmement appointment
 ia appointmetn appointment
 ia appreicable appreciable
@@ -1338,6 +1342,7 @@ ia cohsen chosen
 ia Chirstmas Christmas
 ia Chrismtas Christmas
 ia Christams Christmas
+ia Chrsistmas Christmas
 ia chonrinc chronic
 ia Chuch Church
 ia churjning churning
@@ -1670,6 +1675,7 @@ ia Complicance Compliance
 ia complicance compliance
 ia compliacne compliance
 ia Complinance Compliance
+ia complicancep compliance
 ia compliatn compliant
 ia comiplicated complicated
 ia complyhing complying
@@ -1797,6 +1803,7 @@ ia conrimr confirm
 ia confirmaiton confirmation
 ia Confrimed Confirmed
 ia confligcts conflicts
+ia Cofnormity Conformity
 ia Confusted Confused
 ia confustion confusion
 ia congress Congress
@@ -2167,6 +2174,7 @@ ia currenlyt currently
 ia currenty currently
 ia currnelty currently
 ia currrenlty currently
+ia Cirricula Curricula
 ia Cirruculum Curriculum
 ia ciricullum curriculum
 ia Curosr Cursor
@@ -3269,6 +3277,7 @@ ia estiamtion estimation
 ia estimatoin estimation
 ia esimtaions estimations
 ia Ehternet Ethernet
+ia Eethnet Ethernet
 ia ethecial ethical
 ia ethcially ethically
 ia EThics Ethics
@@ -3378,6 +3387,7 @@ ia execuatble executable
 ia execuatlab executable
 ia executasble executable
 ia exeucutalble executable
+ia executalbe executable
 ia Excute Execute
 ia exectue execute
 ia execture execute
@@ -3905,6 +3915,7 @@ ia functinlal functional
 ia functioanl functional
 ia funtional functional
 ia functinoal functional
+ia funcational functional
 ia FUnctionality Functionality
 ia Functioanlity Functionality
 ia fucntinality functionality
@@ -4346,6 +4357,7 @@ ia Identificaiton Identification
 ia identificaitno identification
 ia identificaiton identification
 ia identiifed identified
+ia iddentified identified
 ia identifer identifier
 ia identiifer identifier
 ia indentifier identifier
@@ -4611,6 +4623,7 @@ ia Ingrediants Ingredients
 ia Inherrently Inherently
 ia inherrently inherently
 ia inheritence inheritance
+ia inhertited inherited
 ia INitial Initial
 ia Iniitla Initial
 ia Initiial Initial
@@ -4628,6 +4641,7 @@ ia intiial initial
 ia intitial initial
 ia nitial initial
 ia intiila initial
+ia Inisital Initial
 ia Initializaiton Initialization
 ia initializaiton initialization
 ia intialization initialization
@@ -4792,6 +4806,7 @@ ia internaitoanl international
 ia internalation international
 ia internatial international
 ia internationl international
+ia Interanationla International
 ia Internat Internet
 ia inteernet internet
 ia intenet internet
@@ -5304,6 +5319,7 @@ ia mangager manager
 ia mangatger manager
 ia manageers managers
 ia managerse managers
+ia managign managing
 ia Machester Manchester
 ia mainiuplate manipulate
 ia mainupalte manipulate
@@ -5707,6 +5723,7 @@ ia naturla natural
 ia nautral natural
 ia Naturaly Naturally
 ia narturally naturally
+ia Neausua Nausea
 ia Navitage Navigate
 ia navigaet navigate
 ia naviation navigation
@@ -5755,6 +5772,7 @@ ia netwrok network
 ia nework network
 ia newtwork network
 ia newtork network
+ia netrok network
 ia netowrking networking
 ia networkign networking
 ia neworks networks
@@ -7450,6 +7468,7 @@ ia rueiquireed required
 ia requiremnet requirement
 ia reuqirement requirement
 ia requiremtn requirement
+ia Requirment Requirement
 ia Requiremetns Requirements
 ia Requirments Requirements
 ia Requirmetnes Requirements
@@ -7642,6 +7661,7 @@ ia Rodrigueq Rodriguez
 ia Roels Roles
 ia roels roles
 ia Reols Roles
+ia roling rolling
 ia roofign roofing
 ia rooom room
 ia roattion rotation
@@ -7947,6 +7967,7 @@ ia Servie Service
 ia Sevice Service
 ia servcie service
 ia srevice service
+ia servie service
 ia Serviecs Services
 ia servieces services
 ia servcies services
@@ -8342,6 +8363,7 @@ ia satandrad standard
 ia satndard standard
 ia standared standard
 ia Stnadard Standard
+ia stdanrd standard
 ia Stanardization Standardization
 ia Stnadards Standards
 ia standarsd standards
